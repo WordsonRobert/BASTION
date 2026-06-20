@@ -1,0 +1,16 @@
+year,generation,F_pedigree,N_census,dataset,notes
+1999,0,0.036,25,isle_royale,Hedrick&Peterson2014_ConservGenet_Layer3+4_only_no_Layer2_F=explicit_in_paper
+2000,1,0.030,29,isle_royale,Hedrick&Peterson2014_F_from_Figure3
+2001,2,0.025,19,isle_royale,Hedrick&Peterson2014_F_from_Figure3
+2002,3,0.028,17,isle_royale,Hedrick&Peterson2014_F_from_Figure3
+2003,4,0.045,19,isle_royale,Hedrick&Peterson2014_F_from_Figure3_f_starts_rising_M93xF58_offspring_becoming_adults
+2004,5,0.065,29,isle_royale,Hedrick&Peterson2014_F_from_Figure3
+2005,6,0.090,30,isle_royale,Hedrick&Peterson2014_F_from_Figure3
+2006,7,0.115,30,isle_royale,Hedrick&Peterson2014_F_from_Figure3
+2007,8,0.150,21,isle_royale,Hedrick&Peterson2014_F_from_Figure3_f=0.375_wolves_appear
+2008,9,0.195,23,isle_royale,Hedrick&Peterson2014_F_from_Figure3_M93_ancestry_peaks_at_59.4pct
+2009,10,0.230,24,isle_royale,Hedrick&Peterson2014_F_EXPLICIT_in_text_maximum_inbreeding
+2010,11,0.190,19,isle_royale,Hedrick&Peterson2014_F_from_Figure3_f=0.375_wolves_dying
+2011,12,0.155,16,isle_royale,Hedrick&Peterson2014_F_from_Figure3_all_f=0.375_wolves_dead_by_year_end
+2012,13,0.133,9,isle_royale,Hedrick&Peterson2014_F_EXPLICIT_first_year_no_reproduction_recorded
+2013,14,0.140,8,isle_royale,Hedrick&Peterson2014_F_EXPLICIT_population_minimum_WARNING_M93_immigrated_1997_violates_closed_system_R_residual_should_flag
